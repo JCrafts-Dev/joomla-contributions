@@ -104,10 +104,13 @@ footer{border-top:1px solid var(--line)}
 .fbar{background:var(--yellow);color:#14171a;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:center;padding:18px 16px;font-size:14px}
 .disc{max-width:1040px;margin:0 auto;padding:14px max(5vw,16px) 22px;font-size:13px;line-height:1.5;color:var(--muted);text-align:center}
 .fbar svg{height:22px;width:auto;display:block;color:#14171a}
-@media(max-width:960px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:960px){
+.two{grid-template-columns:minmax(0,1fr)}
+.row{grid-template-columns:5.5em minmax(0,1fr)}
+.acts{grid-column:2/-1;justify-content:flex-start;margin-top:10px}}
 @media(max-width:640px){
 .row{grid-template-columns:4.6em minmax(0,1fr)}
-.acts{grid-column:1/-1;justify-content:flex-start;margin-top:10px}
+.acts{grid-column:1/-1}
 .brand span:not(.vh){display:none}
 .tbtn .lbl{display:none}}
 a[target="_blank"]::after{content:"\2197" / "";margin-left:.25em;font-weight:400}
