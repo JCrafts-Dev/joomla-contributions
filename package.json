@@ -7,7 +7,8 @@
   "scripts": {
     "start": "eleventy --serve",
     "build": "eleventy",
-    "status": "node scripts/status-diff.mjs"
+    "status": "node scripts/status-diff.mjs",
+    "og": "node scripts/og-image.mjs"
   },
   "engines": {
     "node": ">=20"

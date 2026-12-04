@@ -57,6 +57,7 @@ de:
   soon_h2: Stay tuned – bereits in Vorbereitung
   soon_text: Diese Änderungen sind in Arbeit, aber noch nicht im Joomla-Core eingereicht. Testen ist noch nicht möglich. Wer eine davon voranbringen möchte, kann die <a href="#sponsoring">Entwicklung finanzieren</a>.
   newtab: (öffnet in neuem Tab)
+  og_image: ["Tester gesucht:", "Neues für den Joomla-Core"]
   thanks_h2: Danke
   thanks_financial: Finanzielle Unterstützung
   thanks_financial_text: Vielen Dank, dass ihr Joomla unterstützt!
@@ -126,6 +127,7 @@ en:
   soon_h2: Stay tuned – already in the works
   soon_text: These changes are in progress but not yet submitted to the Joomla core. They cannot be tested yet. If you would like to move one of them forward, you can <a href="#sponsoring">fund the development</a>.
   newtab: (opens in a new tab)
+  og_image: ["Testers wanted:", "New for the Joomla core"]
   thanks_h2: Thank you
   thanks_financial: Financial support
   thanks_financial_text: Thank you very much for supporting Joomla!

@@ -10,7 +10,9 @@ eleventyExcludeFromCollections: true
 <title>JCrafts – Joomla contributions</title>
 <link rel="alternate" hreflang="de" href="{{ site.url }}/de/">
 <link rel="alternate" hreflang="en" href="{{ site.url }}/en/">
-<script>
+{%- set lang = "en" %}{% set t = i18n.en %}{% set og_path = "/" %}
+<meta name="description" content="{{ t.description }}">
+{% include "partials/head-meta.njk" %}<script>
 var l;try{l=localStorage.getItem('jc-lang')}catch(e){}
 if(l!=='de'&&l!=='en'){l=(navigator.language||'en').toLowerCase().indexOf('de')===0?'de':'en'}
 location.replace('/'+l+'/');

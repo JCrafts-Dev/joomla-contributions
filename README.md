@@ -30,6 +30,7 @@ npm install
 npm start        # http://localhost:8080, rebuilds on change
 npm run build    # writes _site/
 npm run status   # dry run of the status check
+npm run og       # renders src/assets/og/og-{de,en}.png (needs rsvg-convert)
 ```
 
 Without a token GitHub allows 60 API requests an hour; the build caches responses for an hour
