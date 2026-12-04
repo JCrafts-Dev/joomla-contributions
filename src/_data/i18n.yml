@@ -11,7 +11,7 @@ de:
   h1_before: Meine Beiträge zu
   h1_after: ", bereit zum Testen"
   lead: Hier stehen alle Änderungen, die ich gerade für den Joomla-Core entwickle und die noch Tests und Unterstützung brauchen. Zusammengehörige Pull Requests sind gruppiert. Jeder Test hilft.
-  jump_test: Wie teste ich?
+  jump_test: Mit Tests unterstützen
   jump_fund: Entwicklung finanzieren
   sponsored_by: Gefördert von
   no_sponsor: Noch ohne Sponsor.
@@ -29,8 +29,8 @@ de:
     conflict: Konflikt mit dem aktuellen Stand
     draft: Entwurf, noch nicht testen
     unknown: Status unbekannt
-  test_h2: Wie teste ich?
-  test_intro: Drei Wege, alle offiziell beschrieben. Wähle den, der am besten zu dir passt.
+  test_h2: Mit Tests unterstützen
+  test_intro: Drei Wege zum Testen, alle offiziell beschrieben. Wähle den, der zu dir passt.
   test_pg_text: Joomla läuft direkt im Browser, ohne Installation. Der Button „Im Playground testen“ oben öffnet den passenden Pull Request.
   test_cs_text: Eine fertige Testumgebung in der Cloud, direkt aus dem Pull Request gestartet.
   test_cs_link: Anleitung im Joomla Manual →
@@ -77,7 +77,7 @@ en:
   h1_before: My contributions to
   h1_after: ", ready for testing"
   lead: These are all changes I am currently developing for the Joomla core that still need tests and support. Related pull requests are grouped. Every test helps.
-  jump_test: How do I test?
+  jump_test: Support with testing
   jump_fund: Fund development
   sponsored_by: Sponsored by
   no_sponsor: No sponsor yet.
@@ -95,8 +95,8 @@ en:
     conflict: conflicts with the current branch
     draft: draft, not ready to test
     unknown: status unknown
-  test_h2: How do I test?
-  test_intro: Three ways, all officially documented. Pick the one that suits you best.
+  test_h2: Support with testing
+  test_intro: Three ways to test, all officially documented. Pick the one that suits you.
   test_pg_text: Joomla runs right in your browser, no installation. The “Test in Playground” button above opens the matching pull request.
   test_cs_text: A ready test environment in the cloud, started right from the pull request.
   test_cs_link: Guide in the Joomla Manual →
