@@ -17,7 +17,7 @@
 {%- endif %}
 {%- set og_path = alt[lang] %}
 {% include "partials/head-meta.njk" %}
-<script>try{var m=localStorage.getItem('jc-theme');if(m)document.documentElement.dataset.theme=m}catch(e){}</script>
+<script src="/assets/js/site.js"></script>
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
@@ -66,17 +66,5 @@
   <p class="disc">{{ t.disclaimer }}</p>
 </footer>
 
-<script>
-{
-const root=document.documentElement,tb=document.getElementById('theme');
-const store=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
-const isDark=()=>root.dataset.theme==='dark'||(!root.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);
-const sync=()=>tb.setAttribute('aria-pressed',String(isDark()));
-sync();
-tb.addEventListener('click',()=>{root.dataset.theme=isDark()?'light':'dark';store('jc-theme',root.dataset.theme);sync()});
-document.querySelectorAll('a[data-lang]').forEach(a=>a.addEventListener('click',()=>store('jc-lang',a.dataset.lang)));
-store('jc-lang','{{ lang }}');
-}
-</script>
 </body>
 </html>

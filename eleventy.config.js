@@ -1,3 +1,5 @@
+import { readFile, writeFile } from "node:fs/promises";
+import { transform } from "esbuild";
 import { load as loadYaml } from "js-yaml";
 
 export default function (eleventyConfig) {
@@ -27,6 +29,19 @@ export default function (eleventyConfig) {
       }))
       .filter((g) => g.prs.length > 0),
   );
+
+  // Minify the stylesheet and the script with esbuild after the passthrough copy
+  // has written them. The HTML stays as written.
+  eleventyConfig.on("eleventy.after", async ({ dir }) => {
+    for (const [file, loader] of [
+      ["assets/site.css", "css"],
+      ["assets/js/site.js", "js"],
+    ]) {
+      const path = `${dir.output}/${file}`;
+      const { code } = await transform(await readFile(path, "utf8"), { loader, minify: true });
+      await writeFile(path, code);
+    }
+  });
 
   eleventyConfig.addFilter("year", (iso) => String(iso).slice(0, 4));
   eleventyConfig.addFilter("day", (iso) => String(iso).slice(0, 10));
