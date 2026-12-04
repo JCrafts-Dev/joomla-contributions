@@ -97,9 +97,9 @@ layout: layouts/base.njk
     <p>{{ t.soon_text | safe }}</p>
     <ul class="ways">
     {%- for item in prs.upcoming %}
-      <li><b>{{ item.title | t(lang) }}</b><span>{{ item.ref }}</span>
-        <span class="links"><a href="{{ item.url }}" target="_blank" rel="noopener">GitHub<span class="vh"> {{ item.ref }} {{ t.newtab }}</span></a>
-        {%- if item.demo %} <a href="{{ item.demo }}" target="_blank" rel="noopener">Demo<span class="vh"> {{ t.newtab }}</span></a>{% endif %}</span></li>
+      <li><b>{{ item.title | t(lang) }}</b>
+        <span class="src"><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.ref }}<span class="vh"> {{ t.newtab }}</span></a>
+        {%- if item.demo %} · <a href="{{ item.demo }}" target="_blank" rel="noopener">Demo<span class="vh"> {{ t.newtab }}</span></a>{% endif %}</span></li>
     {%- endfor %}
     </ul>
   </div>
