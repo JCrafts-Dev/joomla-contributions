@@ -29,10 +29,10 @@ layout: layouts/base.njk
             {%- elif gh.status == "changes" %}
             <span class="off">{{ t.paused }}</span>
             {%- else %}
-            <a class="pri" href="{{ site.testing.playground_pr }}{{ item.number }}">{{ t.btn_playground }}<span class="vh"> #{{ item.number }}</span></a>
-            <a href="{{ site.testing.tracker_pr }}{{ item.number }}">{{ t.btn_report }}<span class="vh"> #{{ item.number }}</span></a>
+            <a class="pri" href="{{ site.testing.playground_pr }}{{ item.number }}" target="_blank" rel="noopener">{{ t.btn_playground }}<span class="vh"> #{{ item.number }} {{ t.newtab }}</span></a>
+            <a href="{{ site.testing.tracker_pr }}{{ item.number }}" target="_blank" rel="noopener">{{ t.btn_report }}<span class="vh"> #{{ item.number }} {{ t.newtab }}</span></a>
             {%- endif %}
-            <a href="https://github.com/{{ site.repo }}/pull/{{ item.number }}">GitHub<span class="vh"> #{{ item.number }}</span></a>
+            <a href="https://github.com/{{ site.repo }}/pull/{{ item.number }}" target="_blank" rel="noopener">GitHub<span class="vh"> #{{ item.number }} {{ t.newtab }}</span></a>
           </div>
         </li>
       {%- endfor %}
@@ -51,9 +51,9 @@ layout: layouts/base.njk
     <h2>{{ t.test_h2 }}</h2>
     <p>{{ t.test_intro }}</p>
     <div class="hair">
-      <div><h3>Joomla Playground</h3><p>{{ t.test_pg_text }}</p><a class="go" href="{{ site.testing.playground }}">joomla-projects.github.io →</a></div>
-      <div><h3>GitHub Codespaces</h3><p>{{ t.test_cs_text }}</p><a class="go" href="{{ site.testing.codespaces }}">{{ t.test_cs_link }}</a></div>
-      <div><h3>{{ t.test_own_h3 }}</h3><p>{{ t.test_own_text }}</p><a class="go" href="{{ site.testing.manual }}">{{ t.test_own_link }}</a><a class="go" style="margin-top:.3em" href="{{ site.testing.patchtester }}">{{ t.test_pt_link }}</a></div>
+      <div><h3>Joomla Playground</h3><p>{{ t.test_pg_text }}</p><a class="go" href="{{ site.testing.playground }}" target="_blank" rel="noopener">joomla-projects.github.io<span class="vh"> {{ t.newtab }}</span></a></div>
+      <div><h3>GitHub Codespaces</h3><p>{{ t.test_cs_text }}</p><a class="go" href="{{ site.testing.codespaces }}" target="_blank" rel="noopener">{{ t.test_cs_link }}<span class="vh"> {{ t.newtab }}</span></a></div>
+      <div><h3>{{ t.test_own_h3 }}</h3><p>{{ t.test_own_text }}</p><a class="go" href="{{ site.testing.manual }}" target="_blank" rel="noopener">{{ t.test_own_link }}<span class="vh"> {{ t.newtab }}</span></a><a class="go" style="margin-top:.3em" href="{{ site.testing.patchtester }}" target="_blank" rel="noopener">{{ t.test_pt_link }}<span class="vh"> {{ t.newtab }}</span></a></div>
     </div>
     <p class="report">{{ t.test_report | safe }}</p>
   </div>
@@ -64,7 +64,7 @@ layout: layouts/base.njk
     <h2>{{ t.ask_h2 }}</h2>
     <p>{{ t.ask_text }}</p>
     <ul class="ways">
-      <li><a href="https://github.com/{{ site.repo }}/pulls/{{ site.github_author }}">{{ t.ask_github }}</a><span>{{ t.ask_github_note }}</span></li>
+      <li><a href="https://github.com/{{ site.repo }}/pulls/{{ site.github_author }}" target="_blank" rel="noopener">{{ t.ask_github }}<span class="vh"> {{ t.newtab }}</span></a><span>{{ t.ask_github_note }}</span></li>
       {%- if site.links.mattermost_url and site.links.mattermost_handle %}
       <li><a href="{{ site.links.mattermost_url }}/messages/@{{ site.links.mattermost_handle }}">{{ t.ask_mattermost }} @{{ site.links.mattermost_handle }}</a><span>{{ t.ask_mattermost_note }}</span></li>
       {%- endif %}
@@ -89,6 +89,22 @@ layout: layouts/base.njk
     </div>
   </div>
 </section>
+
+{%- if prs.upcoming | length %}
+<section class="band soon" id="stay-tuned">
+  <div class="wrap">
+    <h2>{{ t.soon_h2 }}</h2>
+    <p>{{ t.soon_text | safe }}</p>
+    <ul class="ways">
+    {%- for item in prs.upcoming %}
+      <li><b>{{ item.title | t(lang) }}</b><span>{{ item.ref }}</span>
+        <span class="links"><a href="{{ item.url }}" target="_blank" rel="noopener">GitHub<span class="vh"> {{ item.ref }} {{ t.newtab }}</span></a>
+        {%- if item.demo %} <a href="{{ item.demo }}" target="_blank" rel="noopener">Demo<span class="vh"> {{ t.newtab }}</span></a>{% endif %}</span></li>
+    {%- endfor %}
+    </ul>
+  </div>
+</section>
+{%- endif %}
 
 <section class="plate p-cyan band" id="danke">
   <div class="wrap">

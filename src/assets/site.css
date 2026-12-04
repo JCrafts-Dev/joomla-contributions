@@ -109,3 +109,7 @@ footer{border-top:1px solid var(--line)}
 .two{grid-template-columns:minmax(0,1fr)}
 .brand span:not(.vh){display:none}
 .tbtn .lbl{display:none}}
+a[target="_blank"]::after{content:"\2197" / "";margin-left:.25em;font-weight:400}
+.soon .ways li>b{flex:1 1 100%;font-size:17px}
+.soon .ways .links{display:inline-flex;gap:14px;margin-left:auto}
+.soon .ways .links a{color:var(--sec-t, inherit)}

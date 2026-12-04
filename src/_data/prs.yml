@@ -38,3 +38,29 @@ groups:
         title:
           de: Automatische Updates bei Installation per CLI abschalten
           en: Disable automated updates for installation via CLI
+
+# "Stay tuned": work in progress that is not yet a pull request in the
+# Joomla core repository. No status lookup; shown before the thank-you section.
+# ref: short source label shown next to the title; demo: optional.
+upcoming:
+  - title:
+      de: Neues Feld „Kontakt“
+      en: New custom field “Contact”
+    ref: LadySolveig/joomla-cms#19
+    url: https://github.com/LadySolveig/joomla-cms/pull/19
+  - title:
+      de: "Contact Creator: mehr Optionen beim automatischen Anlegen von Kontakten"
+      en: "Contact Creator: more options when contacts are created automatically"
+    ref: LadySolveig/joomla-cms · 6.3/feat/contactcreator-options
+    url: https://github.com/LadySolveig/joomla-cms/compare/6.3-dev...6.3/feat/contactcreator-options
+  - title:
+      de: "Befehlspalette im Administrator: Menüpunkte und Aktionen per Tastatur finden"
+      en: "Command palette in the administrator: find menu items and actions by keyboard"
+    ref: LadySolveig/joomla-cms#18
+    url: https://github.com/LadySolveig/joomla-cms/pull/18
+    demo: https://commands.demo.jcrafts.dev/administrator/
+  - title:
+      de: "Webhooks für Joomla 6: externe Dienste automatisch über Ereignisse benachrichtigen"
+      en: "Webhooks for Joomla 6: notify external services about events automatically"
+    ref: joomla-projects/webhooks#1
+    url: https://github.com/joomla-projects/webhooks/pull/1

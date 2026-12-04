@@ -33,12 +33,12 @@ de:
   test_intro: Drei Wege zum Testen, alle offiziell beschrieben. Wähle den, der zu dir passt.
   test_pg_text: Joomla läuft direkt im Browser, ohne Installation. Der Button „Im Playground testen“ oben öffnet den passenden Pull Request.
   test_cs_text: Eine fertige Testumgebung in der Cloud, direkt aus dem Pull Request gestartet.
-  test_cs_link: Anleitung im Joomla Manual →
+  test_cs_link: Anleitung im Joomla Manual
   test_own_h3: Eigene Testseite mit Patch Tester
   test_own_text: Lokale Joomla-Installation, auf der die Komponente Patch Tester Pull Requests einspielt.
-  test_own_link: Manuelles Testen im Joomla Manual →
-  test_pt_link: Patch Tester herunterladen →
-  test_report: Dein Ergebnis meldest du auf <a href="https://issues.joomla.org/">issues.joomla.org</a> beim jeweiligen Pull Request („Test this“).
+  test_own_link: Manuelles Testen im Joomla Manual
+  test_pt_link: Patch Tester herunterladen
+  test_report: Dein Ergebnis meldest du auf <a href="https://issues.joomla.org/" target="_blank" rel="noopener">issues.joomla.org<span class="vh"> (öffnet in neuem Tab)</span></a> beim jeweiligen Pull Request („Test this“).
   ask_h2: Fragen zu einem Pull Request?
   ask_text: Du kommst beim Testen nicht weiter oder etwas ist unklar? Frag einfach, ich antworte gern, auch auf kleine Fragen.
   ask_github: Im Pull Request auf GitHub kommentieren
@@ -54,6 +54,9 @@ de:
   fund_pay: Direkt bezahlen
   fund_joomla_q: Sie möchten lieber das Joomla-Projekt als Ganzes unterstützen?
   fund_joomla: Joomla direkt sponsern
+  soon_h2: Stay tuned – bereits in Vorbereitung
+  soon_text: Diese Änderungen sind in Arbeit, aber noch nicht im Joomla-Core eingereicht. Testen ist noch nicht möglich. Wer eine davon voranbringen möchte, kann die <a href="#sponsoring">Entwicklung finanzieren</a>.
+  newtab: (öffnet in neuem Tab)
   thanks_h2: Danke
   thanks_financial: Finanzielle Unterstützung
   thanks_financial_text: Vielen Dank, dass ihr Joomla unterstützt!
@@ -99,12 +102,12 @@ en:
   test_intro: Three ways to test, all officially documented. Pick the one that suits you.
   test_pg_text: Joomla runs right in your browser, no installation. The “Test in Playground” button above opens the matching pull request.
   test_cs_text: A ready test environment in the cloud, started right from the pull request.
-  test_cs_link: Guide in the Joomla Manual →
+  test_cs_link: Guide in the Joomla Manual
   test_own_h3: Your own test site with Patch Tester
   test_own_text: A local Joomla installation where the Patch Tester component applies pull requests.
-  test_own_link: Manual testing in the Joomla Manual →
-  test_pt_link: Download Patch Tester →
-  test_report: Report your result on <a href="https://issues.joomla.org/">issues.joomla.org</a> at the pull request (“Test this”).
+  test_own_link: Manual testing in the Joomla Manual
+  test_pt_link: Download Patch Tester
+  test_report: Report your result on <a href="https://issues.joomla.org/" target="_blank" rel="noopener">issues.joomla.org<span class="vh"> (opens in a new tab)</span></a> at the pull request (“Test this”).
   ask_h2: Questions about a pull request?
   ask_text: Stuck while testing or something is unclear? Just ask, I am happy to answer, small questions included.
   ask_github: Comment on the pull request on GitHub
@@ -120,6 +123,9 @@ en:
   fund_pay: Pay directly
   fund_joomla_q: Prefer to support the Joomla project as a whole?
   fund_joomla: Sponsor Joomla directly
+  soon_h2: Stay tuned – already in the works
+  soon_text: These changes are in progress but not yet submitted to the Joomla core. They cannot be tested yet. If you would like to move one of them forward, you can <a href="#sponsoring">fund the development</a>.
+  newtab: (opens in a new tab)
   thanks_h2: Thank you
   thanks_financial: Financial support
   thanks_financial_text: Thank you very much for supporting Joomla!
