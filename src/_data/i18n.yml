@@ -1,0 +1,123 @@
+# Interface texts per language.
+de:
+  locale: de
+  langname: Deutsch
+  langswitch: Sprache wählen, aktuell Deutsch
+  theme: Dunkelmodus
+  theme_label: Dunkel
+  skip: Zum Inhalt springen
+  title: Offene Joomla-Pull-Requests – JCrafts
+  description: Offene Pull Requests von Martina Scholz (JCrafts) für den Joomla-Core, bereit zum Testen.
+  h1_before: Offene Pull Requests für
+  lead: Hier stehen alle Änderungen, die ich gerade für den Joomla-Core entwickle und die noch Tests und Unterstützung brauchen. Zusammengehörige Pull Requests sind gruppiert. Jeder Test hilft.
+  jump_test: Wie teste ich?
+  jump_fund: Entwicklung finanzieren
+  sponsored_by: Gefördert von
+  no_sponsor: Noch ohne Sponsor.
+  become_sponsor: Sponsor werden
+  btn_playground: Im Playground testen
+  btn_report: Test melden
+  not_testable: Noch nicht testbar
+  empty: Gerade ist kein Pull Request offen. Mehr zu meiner Arbeit für Joomla steht auf jcrafts.dev.
+  updated: Stand
+  status:
+    tests: wartet auf Tests
+    changes: Änderungen angefragt
+    rtc: bereit zum Übernehmen (RTC)
+    conflict: Konflikt mit dem aktuellen Stand
+    draft: Entwurf, noch nicht testen
+    unknown: Status unbekannt
+  test_h2: Wie teste ich?
+  test_intro: Drei Wege, alle offiziell beschrieben. Wähle den, der am besten zu dir passt.
+  test_pg_text: Joomla läuft direkt im Browser, ohne Installation. Der Button „Im Playground testen“ oben öffnet den passenden Pull Request.
+  test_cs_text: Eine fertige Testumgebung in der Cloud, direkt aus dem Pull Request gestartet.
+  test_cs_link: Anleitung im Joomla Manual →
+  test_own_h3: Eigene Testseite mit Patch Tester
+  test_own_text: Lokale Joomla-Installation, auf der die Komponente Patch Tester Pull Requests einspielt.
+  test_own_link: Manuelles Testen im Joomla Manual →
+  test_pt_link: Patch Tester herunterladen →
+  test_report: Dein Ergebnis meldest du auf <a href="https://issues.joomla.org/">issues.joomla.org</a> beim jeweiligen Pull Request („Test this“).
+  ask_h2: Fragen zu einem Pull Request?
+  ask_text: Du kommst beim Testen nicht weiter oder etwas ist unklar? Frag einfach, ich antworte gern, auch auf kleine Fragen.
+  ask_github: Im Pull Request auf GitHub kommentieren
+  ask_github_note: öffentlich, so hilft die Antwort auch anderen
+  ask_mattermost_note: im Joomla-Chat
+  ask_contact: Kontaktformular auf jcrafts.dev
+  ask_contact_note: wenn es lieber persönlich sein soll
+  fund_h2: Diese Arbeit braucht finanzierte Entwicklungszeit.
+  fund_text: Entwicklung, Tests, Review-Runden und das Nachziehen an neue Joomla-Versionen sind nur möglich, wenn Unternehmen und Organisationen, die davon profitieren, Entwicklerstunden finanzieren. Sie erhalten eine Rechnung und werden auf Wunsch als Sponsor genannt.
+  fund_nomerge: Sponsoring finanziert die Arbeit, garantiert aber nicht, dass ein Pull Request übernommen wird. Darüber entscheiden das Joomla-Projekt und die Community.
+  fund_btn: Entwicklung finanzieren
+  fund_pay: Direkt bezahlen
+  thanks_h2: Danke
+  thanks_financial: Finanzielle Unterstützung
+  thanks_financial_text: Vielen Dank, dass ihr Joomla unterstützt!
+  thanks_become: Selbst Sponsor werden →
+  thanks_support: Support
+  footer_nav: Fußzeile
+  legal_nav: Rechtliches
+  contact: Kontakt
+  imprint: Impressum
+  privacy: Datenschutz
+  disclaimer: Martina Scholz - JCrafts und diese Seite (contribute.jcrafts.dev) sind nicht mit dem Joomla! Project™ verbunden oder werden von diesem unterstützt. Jegliche Produkte und Dienstleistungen, die über diese Seite angeboten werden, werden nicht vom Joomla! Project oder Open Source Matters, Inc. unterstützt oder garantiert. Die Verwendung des Namens Joomla!®, des Symbols, des Logos und der zugehörigen Warenzeichen ist unter einer eingeschränkten Lizenz erlaubt, die von Open Source Matters, Inc. gewährt wird.
+en:
+  locale: en
+  langname: English
+  langswitch: "Choose language, current: English"
+  theme: Dark mode
+  theme_label: Dark
+  skip: Skip to content
+  title: Open Joomla pull requests – JCrafts
+  description: Open pull requests by Martina Scholz (JCrafts) for the Joomla core, ready for testing.
+  h1_before: Open pull requests for
+  lead: These are all changes I am currently developing for the Joomla core that still need tests and support. Related pull requests are grouped. Every test helps.
+  jump_test: How do I test?
+  jump_fund: Fund development
+  sponsored_by: Sponsored by
+  no_sponsor: No sponsor yet.
+  become_sponsor: Become a sponsor
+  btn_playground: Test in Playground
+  btn_report: Report test
+  not_testable: Not testable yet
+  empty: No pull request is open right now. More about my work for Joomla is on jcrafts.dev.
+  updated: Updated
+  status:
+    tests: needs tests
+    changes: changes requested
+    rtc: ready to commit (RTC)
+    conflict: conflicts with the current branch
+    draft: draft, not ready to test
+    unknown: status unknown
+  test_h2: How do I test?
+  test_intro: Three ways, all officially documented. Pick the one that suits you best.
+  test_pg_text: Joomla runs right in your browser, no installation. The “Test in Playground” button above opens the matching pull request.
+  test_cs_text: A ready test environment in the cloud, started right from the pull request.
+  test_cs_link: Guide in the Joomla Manual →
+  test_own_h3: Your own test site with Patch Tester
+  test_own_text: A local Joomla installation where the Patch Tester component applies pull requests.
+  test_own_link: Manual testing in the Joomla Manual →
+  test_pt_link: Download Patch Tester →
+  test_report: Report your result on <a href="https://issues.joomla.org/">issues.joomla.org</a> at the pull request (“Test this”).
+  ask_h2: Questions about a pull request?
+  ask_text: Stuck while testing or something is unclear? Just ask, I am happy to answer, small questions included.
+  ask_github: Comment on the pull request on GitHub
+  ask_github_note: public, so the answer helps others too
+  ask_mattermost_note: in the Joomla chat
+  ask_contact: Contact form on jcrafts.dev
+  ask_contact_note: if you prefer to ask privately
+  fund_h2: This work needs funded development time.
+  fund_text: Development, tests, review rounds and keeping up with new Joomla versions are only possible when companies and organisations that benefit fund developer hours. You receive an invoice and, if you like, are named as a sponsor.
+  fund_nomerge: Sponsoring funds the work; it does not guarantee that a pull request is merged. That decision rests with the Joomla project and its community.
+  fund_btn: Fund development
+  fund_pay: Pay directly
+  thanks_h2: Thank you
+  thanks_financial: Financial support
+  thanks_financial_text: Thank you very much for supporting Joomla!
+  thanks_become: Become a sponsor →
+  thanks_support: Support
+  footer_nav: Footer
+  legal_nav: Legal
+  contact: Contact
+  imprint: Legal notice
+  privacy: Privacy
+  disclaimer: Martina Scholz - JCrafts and this site (contribute.jcrafts.dev) is not affiliated with or endorsed by The Joomla! Project™. Any products and services provided through this site are not supported or warrantied by The Joomla! Project or Open Source Matters, Inc. Use of the Joomla!® name, symbol, logo and related trademarks is permitted under a limited license granted by Open Source Matters, Inc.

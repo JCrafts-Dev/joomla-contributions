@@ -1,0 +1,5 @@
+{%- if sponsor -%}
+<span class="spon">{{ t.sponsored_by }} <a href="{{ sponsor.url }}">{{ sponsor.name }}</a></span>
+{%- else -%}
+<span class="spon">{{ t.no_sponsor }} <a href="#sponsoring">{{ t.become_sponsor }}</a></span>
+{%- endif -%}

@@ -1,0 +1,112 @@
+---
+layout: layouts/base.njk
+---
+{%- set t = i18n[lang] -%}
+{%- set chip = { tests: "c-wait", changes: "c-warn", conflict: "c-warn", rtc: "c-ok", draft: "c-draft", unknown: "c-draft" } -%}
+<section class="band" id="prs">
+  <div class="wrap">
+    <h1>{{ t.h1_before }} <span class="uy">Joomla</span></h1>
+    <p class="lead">{{ t.lead }}</p>
+    <div class="jump"><a href="#testen">{{ t.jump_test }}</a><a href="#sponsoring">{{ t.jump_fund }}</a></div>
+
+    {%- set groups = prs.groups | openGroups(github.pulls) %}
+    {%- for group in groups %}
+    <div class="group">
+      <div class="gh"><h2 class="gt">{{ group.title | t(lang) }}</h2>{% set sponsor = group.sponsor %}{% include "partials/sponsor.njk" %}</div>
+      <ul class="list">
+      {%- for item in group.prs %}
+        {%- set gh = github.pulls[item.number] %}
+        <li class="row">
+          <div class="no">#{{ item.number }}<small>Joomla {{ gh.base | replace("-dev", "") if gh.base else "" }}</small></div>
+          <div>
+            <div class="ttl">{{ item.title | t(lang) }}{% if gh.title %}<span class="orig">{{ gh.title }}</span>{% endif %}</div>
+            <span class="chip {{ chip[gh.status] }}">{{ t.status[gh.status] }}</span>
+            {%- if item.sponsor %} {% set sponsor = item.sponsor %}{% include "partials/sponsor.njk" %}{% endif %}
+          </div>
+          <div class="acts">
+            {%- if gh.status == "draft" %}
+            <span class="off">{{ t.not_testable }}</span>
+            {%- else %}
+            <a class="pri" href="{{ site.testing.playground_pr }}{{ item.number }}">{{ t.btn_playground }}<span class="vh"> #{{ item.number }}</span></a>
+            <a href="{{ site.testing.tracker_pr }}{{ item.number }}">{{ t.btn_report }}<span class="vh"> #{{ item.number }}</span></a>
+            {%- endif %}
+            <a href="https://github.com/{{ site.repo }}/pull/{{ item.number }}">GitHub<span class="vh"> #{{ item.number }}</span></a>
+          </div>
+        </li>
+      {%- endfor %}
+      </ul>
+    </div>
+    {%- endfor %}
+    {%- if not groups | length %}
+    <p class="empty">{{ t.empty }} <a href="{{ site.links.contributions }}">Let's contribute!</a></p>
+    {%- endif %}
+    <p class="sample">{{ t.updated }}: <time datetime="{{ github.fetched }}">{{ github.fetched | day }}</time></p>
+  </div>
+</section>
+
+<section class="plate p-green band" id="testen">
+  <div class="wrap">
+    <h2>{{ t.test_h2 }}</h2>
+    <p>{{ t.test_intro }}</p>
+    <div class="hair">
+      <div><h3>Joomla Playground</h3><p>{{ t.test_pg_text }}</p><a class="go" href="{{ site.testing.playground }}">joomla-projects.github.io →</a></div>
+      <div><h3>GitHub Codespaces</h3><p>{{ t.test_cs_text }}</p><a class="go" href="{{ site.testing.codespaces }}">{{ t.test_cs_link }}</a></div>
+      <div><h3>{{ t.test_own_h3 }}</h3><p>{{ t.test_own_text }}</p><a class="go" href="{{ site.testing.manual }}">{{ t.test_own_link }}</a><a class="go" style="margin-top:.3em" href="{{ site.testing.patchtester }}">{{ t.test_pt_link }}</a></div>
+    </div>
+    <p class="report">{{ t.test_report | safe }}</p>
+  </div>
+</section>
+
+<section class="band ask" id="fragen">
+  <div class="wrap">
+    <h2>{{ t.ask_h2 }}</h2>
+    <p>{{ t.ask_text }}</p>
+    <ul class="ways">
+      <li><a href="https://github.com/{{ site.repo }}/pulls/{{ site.github_author }}">{{ t.ask_github }}</a><span>{{ t.ask_github_note }}</span></li>
+      {%- if site.links.mattermost_url and site.links.mattermost_handle %}
+      <li><a href="{{ site.links.mattermost_url }}">Mattermost: @{{ site.links.mattermost_handle }}</a><span>{{ t.ask_mattermost_note }}</span></li>
+      {%- endif %}
+      <li><a href="{{ site.links.contact }}">{{ t.ask_contact }}</a><span>{{ t.ask_contact_note }}</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="plate p-yellow band" id="sponsoring">
+  <div class="wrap two">
+    <div>
+      <h2>{{ t.fund_h2 }}</h2>
+      <p>{{ t.fund_text }}</p>
+      <p>{{ t.fund_nomerge }}</p>
+    </div>
+    <div class="ctas">
+      <a class="btn cta" href="{{ site.links.contact }}">{{ t.fund_btn }}</a>
+      {%- if site.links.payment %}<a class="btn" href="{{ site.links.payment }}">{{ t.fund_pay }}</a>{% endif %}
+    </div>
+  </div>
+</section>
+
+<section class="plate p-cyan band" id="danke">
+  <div class="wrap">
+    <h2>{{ t.thanks_h2 }}</h2>
+    <div class="hair thx">
+      <div>
+        <h3>{{ t.thanks_financial }}</h3>
+        <ul>
+        {%- for s in thanks.financial %}
+          <li><a href="{{ s.url }}">{{ s.name | t(lang) }}</a><span>{{ s.note | t(lang) | safe }}</span></li>
+        {%- endfor %}
+        </ul>
+        <p>{{ t.thanks_financial_text }}</p>
+        <a class="go" href="#sponsoring">{{ t.thanks_become }}</a>
+      </div>
+      <div>
+        <h3>{{ t.thanks_support }}</h3>
+        <ul>
+        {%- for s in thanks.support %}
+          <li>{% if s.url %}<a href="{{ s.url }}">{{ s.name | t(lang) }}</a>{% else %}<b>{{ s.name | t(lang) }}</b>{% endif %}<span>{{ s.note | t(lang) | safe }}</span></li>
+        {%- endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,19 @@
+# Thank-you section. Text per language.
+financial:
+  - name: webgras.at
+    url: https://www.webgras.at/
+    note:
+      de: Kontakt-Funktionen, teilweise finanziert
+      en: Contact features, partially sponsored
+support:
+  - name: Enhancement Development Team
+    url: https://volunteers.joomla.org/teams/joomla-enhancement-development-team
+    note:
+      de: Begleitung, Rat und Review, besonders <a href="https://github.com/obuisard">Olivier Buisard</a> und <a href="https://github.com/sdwjoomla">SD Williams</a>
+      en: Guidance, advice and review, especially <a href="https://github.com/obuisard">Olivier Buisard</a> and <a href="https://github.com/sdwjoomla">SD Williams</a>
+  - name:
+      de: Alle, die testen
+      en: Everyone who tests
+    note:
+      de: Ohne Tests kommt keine Änderung in Joomla.
+      en: No change gets into Joomla without tests.

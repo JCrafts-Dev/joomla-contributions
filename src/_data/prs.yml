@@ -1,0 +1,40 @@
+# Curated list of pull requests, grouped in test order.
+# Only pull requests that GitHub reports as open are shown; merged or
+# closed ones drop off the page with the next build.
+#
+# sponsor (group or pull request): { name: ..., url: ... } or null.
+# A pull request's own sponsor wins over its group's.
+groups:
+  - id: article-field
+    title:
+      de: Benutzerdefiniertes Feld „Beitrag“ und Grundlagen
+      en: Custom field “Article” and groundwork
+    sponsor: null
+    prs:
+      - number: 48314
+        title:
+          de: Regel „exists“ bei nicht verpflichtenden Feldern
+          en: Rule “exists” for non-required fields
+      - number: 48301
+        title:
+          de: "Modal-Auswahl: ausgecheckte Einträge nicht bearbeiten"
+          en: "Modal select: no editing of checked-out items"
+      - number: 48300
+        title:
+          de: Neues Feld „Beitrag“
+          en: New custom field “Article”
+
+  - id: other
+    title:
+      de: Weitere
+      en: Other
+    sponsor: null
+    prs:
+      - number: 48121
+        title:
+          de: "Medien: Kopieren ins Wurzelverzeichnis und Prüfung von Dateisätzen"
+          en: "Media: copying to the root folder and fileset check"
+      - number: 47704
+        title:
+          de: Automatische Updates bei Installation per CLI abschalten
+          en: Disable automated updates for installation via CLI

@@ -1,0 +1,23 @@
+---
+permalink: /
+eleventyExcludeFromCollections: true
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JCrafts – Joomla contributions</title>
+<link rel="alternate" hreflang="de" href="{{ site.url }}/de/">
+<link rel="alternate" hreflang="en" href="{{ site.url }}/en/">
+<script>
+var l;try{l=localStorage.getItem('jc-lang')}catch(e){}
+if(l!=='de'&&l!=='en'){l=(navigator.language||'en').toLowerCase().indexOf('de')===0?'de':'en'}
+location.replace('/'+l+'/');
+</script>
+<meta http-equiv="refresh" content="3;url=/en/">
+</head>
+<body>
+<noscript><p><a href="/de/" hreflang="de" lang="de">Deutsch</a> · <a href="/en/" hreflang="en" lang="en">English</a></p></noscript>
+</body>
+</html>

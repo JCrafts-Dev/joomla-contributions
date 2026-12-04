@@ -1,0 +1,20 @@
+{
+  "name": "joomla-contributions",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "contribute.jcrafts.dev: open Joomla core pull requests by Martina Scholz (JCrafts), ready for testing.",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy",
+    "status": "node scripts/status-diff.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2",
+    "@11ty/eleventy-fetch": "^6.0.1",
+    "js-yaml": "^5.5.0"
+  }
+}

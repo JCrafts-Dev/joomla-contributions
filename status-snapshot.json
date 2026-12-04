@@ -1,0 +1,77 @@
+{
+  "47704": {
+    "number": 47704,
+    "title": "[6.3] Add option to disable automated updates for installation via cli",
+    "url": "https://github.com/joomla/joomla-cms/pull/47704",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "base": "6.3-dev",
+    "labels": [
+      "Feature",
+      "Language Change",
+      "PR-6.3-dev"
+    ],
+    "status": "draft"
+  },
+  "48121": {
+    "number": 48121,
+    "title": "[6.2] Prevent root copy failure in FileAdapter and improve fileset check",
+    "url": "https://github.com/joomla/joomla-cms/pull/48121",
+    "state": "open",
+    "draft": false,
+    "merged": false,
+    "base": "6.2-dev",
+    "labels": [
+      "Language Change",
+      "PR-6.2-dev"
+    ],
+    "status": "tests"
+  },
+  "48300": {
+    "number": 48300,
+    "title": "[6.3] [AI] Custom Field - Article",
+    "url": "https://github.com/joomla/joomla-cms/pull/48300",
+    "state": "open",
+    "draft": false,
+    "merged": false,
+    "base": "6.3-dev",
+    "labels": [
+      "Feature",
+      "Language Change",
+      "Updates Requested",
+      "Feature:Fields",
+      "PR-6.3-dev"
+    ],
+    "status": "changes"
+  },
+  "48301": {
+    "number": 48301,
+    "title": "[6.3] [AI] Modal select field: do not offer editing of a checked out item and refactor",
+    "url": "https://github.com/joomla/joomla-cms/pull/48301",
+    "state": "open",
+    "draft": false,
+    "merged": false,
+    "base": "6.3-dev",
+    "labels": [
+      "Language Change",
+      "NPM Resource Changed",
+      "PR-6.3-dev"
+    ],
+    "status": "tests"
+  },
+  "48314": {
+    "number": 48314,
+    "title": "[6.2] Fix ExistsRule validation if field is not required",
+    "url": "https://github.com/joomla/joomla-cms/pull/48314",
+    "state": "open",
+    "draft": false,
+    "merged": false,
+    "base": "6.2-dev",
+    "labels": [
+      "bug",
+      "PR-6.2-dev"
+    ],
+    "status": "tests"
+  }
+}

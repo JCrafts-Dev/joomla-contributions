@@ -1,0 +1,25 @@
+# Site settings. URLs left empty hide the matching button or section.
+url: https://contribute.jcrafts.dev
+author: Martina Scholz
+github_author: LadySolveig
+repo: joomla/joomla-cms
+links:
+  home: https://jcrafts.dev/
+  contact: https://jcrafts.dev/kontakt
+  imprint: https://jcrafts.dev/impressum
+  privacy: https://jcrafts.dev/datenschutz
+  contributions: https://jcrafts.dev/lets-contribute-joomla-github-zum-mitmachen
+  poweredby: https://simplysmart-it.de
+  # Chat for questions about a pull request. Empty: the entry is hidden.
+  mattermost_url: ""
+  mattermost_handle: ""
+  # Later, e.g. a Stripe Payment Link. Empty: only the contact button is shown.
+  payment: ""
+testing:
+  playground: https://joomla-projects.github.io/joomla-playground/
+  playground_pr: https://joomla-projects.github.io/joomla-playground/?pr=
+  codespaces: https://manual.joomla.org/docs/5.4/testing/manually/github-codespaces/
+  manual: https://manual.joomla.org/docs/next/testing/manually/
+  patchtester: https://github.com/joomla-extensions/patchtester
+  tracker: https://issues.joomla.org/
+  tracker_pr: https://issues.joomla.org/tracker/joomla-cms/
