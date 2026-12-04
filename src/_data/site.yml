@@ -17,7 +17,7 @@ links:
   # Later, e.g. a Stripe Payment Link. Empty: only the contact button is shown.
   payment: ""
   # Sponsoring for the Joomla project itself; empty hides the line
-  joomla_sponsor: https://github.com/sponsors/joomla
+  joomla_sponsor: https://www.joomla.org/sponsor.html
 testing:
   playground: https://joomla-projects.github.io/joomla-playground/
   playground_pr: https://joomla-projects.github.io/joomla-playground/?pr=
