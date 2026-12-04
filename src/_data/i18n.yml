@@ -8,7 +8,8 @@ de:
   skip: Zum Inhalt springen
   title: Offene Joomla-Pull-Requests – JCrafts
   description: Offene Pull Requests von Martina Scholz (JCrafts) für den Joomla-Core, bereit zum Testen.
-  h1_before: Offene Pull Requests für
+  h1_before: Meine Beiträge zu
+  h1_after: ", bereit zum Testen"
   lead: Hier stehen alle Änderungen, die ich gerade für den Joomla-Core entwickle und die noch Tests und Unterstützung brauchen. Zusammengehörige Pull Requests sind gruppiert. Jeder Test hilft.
   jump_test: Wie teste ich?
   jump_fund: Entwicklung finanzieren
@@ -69,7 +70,8 @@ en:
   skip: Skip to content
   title: Open Joomla pull requests – JCrafts
   description: Open pull requests by Martina Scholz (JCrafts) for the Joomla core, ready for testing.
-  h1_before: Open pull requests for
+  h1_before: My contributions to
+  h1_after: ", ready for testing"
   lead: These are all changes I am currently developing for the Joomla core that still need tests and support. Related pull requests are grouped. Every test helps.
   jump_test: How do I test?
   jump_fund: Fund development
