@@ -94,12 +94,13 @@ layout: layouts/base.njk
 <section class="band soon" id="stay-tuned">
   <div class="wrap">
     <h2>{{ t.soon_h2 }}</h2>
-    <p>{{ t.soon_text | safe }}</p>
+    <p>{{ t.soon_text }}</p>
+    <p>{{ t.soon_invite | safe }}</p>
     <ul class="ways">
     {%- for item in prs.upcoming %}
       <li><b>{{ item.title | t(lang) }}</b>
         <span class="src"><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.ref }}<span class="vh"> {{ t.newtab }}</span></a>
-        {%- if item.demo %} · <a href="{{ item.demo }}" target="_blank" rel="noopener">Demo<span class="vh"> {{ t.newtab }}</span></a>{% endif %}</span></li>
+        {%- if item.demo %} <a class="demo" href="{{ item.demo }}" target="_blank" rel="noopener">{{ t.demo }}<span class="vh"> {{ t.newtab }}</span></a>{% endif %}</span></li>
     {%- endfor %}
     </ul>
   </div>

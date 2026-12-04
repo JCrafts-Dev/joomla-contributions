@@ -55,8 +55,10 @@ de:
   fund_joomla_q: Sie möchten lieber das Joomla-Projekt als Ganzes unterstützen?
   fund_joomla: Joomla direkt sponsern
   soon_h2: Stay tuned – bereits in Vorbereitung
-  soon_text: Diese Änderungen sind in Arbeit, aber noch nicht im Joomla-Core eingereicht. Testen ist noch nicht möglich. Wer eine davon voranbringen möchte, kann die <a href="#sponsoring">Entwicklung finanzieren</a>.
+  soon_text: Diese Änderungen sind in Arbeit, aber noch nicht im Joomla-Core eingereicht. Testen ist noch nicht möglich.
+  soon_invite: Ich freue mich über <a href="#fragen">Feedback</a> und über Sponsoren, die die Entwicklung <a href="#sponsoring">mitfinanzieren</a>.
   newtab: (öffnet in neuem Tab)
+  demo: Demo ansehen
   og_image: ["Tester gesucht:", "Neues für den Joomla-Core"]
   thanks_h2: Danke
   thanks_financial: Finanzielle Unterstützung
@@ -125,8 +127,10 @@ en:
   fund_joomla_q: Prefer to support the Joomla project as a whole?
   fund_joomla: Sponsor Joomla directly
   soon_h2: Stay tuned – already in the works
-  soon_text: These changes are in progress but not yet submitted to the Joomla core. They cannot be tested yet. If you would like to move one of them forward, you can <a href="#sponsoring">fund the development</a>.
+  soon_text: These changes are in progress but not yet submitted to the Joomla core. They cannot be tested yet.
+  soon_invite: I welcome <a href="#fragen">feedback</a>, and sponsors who help <a href="#sponsoring">fund the development</a>.
   newtab: (opens in a new tab)
+  demo: View demo
   og_image: ["Testers wanted:", "New for the Joomla core"]
   thanks_h2: Thank you
   thanks_financial: Financial support
