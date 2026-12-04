@@ -3,8 +3,8 @@ financial:
   - name: webgras.at
     url: https://www.webgras.at/
     note:
-      de: Kontakt-Funktionen, mitfinanziert
-      en: Contact features, co-funded
+      de: Kontakt-Funktionen, mitfinanziert und in enger Zusammenarbeit entwickelt
+      en: Contact features, co-funded and developed in close collaboration
 support:
   - name: Enhancement Development Team
     url: https://volunteers.joomla.org/teams/joomla-enhancement-development-team
