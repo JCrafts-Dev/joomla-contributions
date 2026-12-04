@@ -49,6 +49,7 @@ de:
   ask_contact_note: wenn es lieber persönlich sein soll
   fund_h2: Diese Arbeit braucht finanzierte Entwicklungszeit.
   fund_text: Entwicklung, Tests, Review-Runden und das Nachziehen an neue Joomla-Versionen sind nur möglich, wenn Unternehmen und Organisationen, die davon profitieren, Entwicklerstunden finanzieren. Sie erhalten eine Rechnung und werden auf Wunsch als Sponsor genannt.
+  fund_project: Auch als gemeinsames Projekt möglich. Brauchen Sie eine Funktion für Ihre eigene Website oder ein Kundenprojekt, setzen wir das Projekt gemeinsam um und prüfen dabei, ob sich die Funktion auch als Beitrag zum Joomla-Core eignet. Sie bekommen die Lösung für Ihr Projekt, und im besten Fall profitiert die ganze Community mit.
   fund_nomerge: Sponsoring finanziert die Arbeit, garantiert aber nicht, dass ein Pull Request übernommen wird. Darüber entscheiden das Joomla-Projekt und die Community.
   fund_btn: Entwicklung finanzieren
   fund_pay: Direkt bezahlen
@@ -121,6 +122,7 @@ en:
   ask_contact_note: if you prefer to ask privately
   fund_h2: This work needs funded development time.
   fund_text: Development, tests, review rounds and keeping up with new Joomla versions are only possible when companies and organisations that benefit fund developer hours. You receive an invoice and, if you like, are named as a sponsor.
+  fund_project: This also works as a joint project. If you need a feature for your own site or a client project, we carry out the project together and check along the way whether the feature is also a good fit for a Joomla core contribution. You get the solution for your project, and at best the whole community benefits too.
   fund_nomerge: Sponsoring funds the work; it does not guarantee that a pull request is merged. That decision rests with the Joomla project and its community.
   fund_btn: Fund development
   fund_pay: Pay directly
