@@ -44,6 +44,10 @@ in `.cache/`. Set `GITHUB_TOKEN` to raise the limit.
    (status, labels, target branch) and open pull requests missing from `prs.yml` are posted as a
    comment on the issue **PR-Status**, and the new snapshot is committed.
 
+Dependencies (npm packages and the pinned GitHub Actions) are kept up to date by
+[Renovate](https://docs.renovatebot.com/) (`renovate.json`); install the Renovate GitHub App for
+the repository.
+
 Repository settings: *Pages → Source: GitHub Actions*, custom domain `contribute.jcrafts.dev`
 (DNS: `CNAME contribute → jcrafts-dev.github.io`), *Enforce HTTPS*.
 
