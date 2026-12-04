@@ -66,7 +66,7 @@ layout: layouts/base.njk
     <ul class="ways">
       <li><a href="https://github.com/{{ site.repo }}/pulls/{{ site.github_author }}" target="_blank" rel="noopener">{{ t.ask_github }}<span class="vh"> {{ t.newtab }}</span></a><span>{{ t.ask_github_note }}</span></li>
       {%- if site.links.mattermost_url and site.links.mattermost_handle %}
-      <li><a href="{{ site.links.mattermost_url }}/messages/@{{ site.links.mattermost_handle }}">{{ t.ask_mattermost }} @{{ site.links.mattermost_handle }}</a><span>{{ t.ask_mattermost_note }}</span></li>
+      <li><a href="{{ site.links.mattermost_url }}/messages/@{{ site.links.mattermost_handle }}" target="_blank" rel="noopener">{{ t.ask_mattermost }} @{{ site.links.mattermost_handle }}<span class="vh"> {{ t.newtab }}</span></a><span>{{ t.ask_mattermost_note }}</span></li>
       {%- endif %}
       <li><a href="{{ site.links.contact }}">{{ t.ask_contact }}</a><span>{{ t.ask_contact_note }}</span></li>
     </ul>
