@@ -116,3 +116,4 @@ a[target="_blank"]::after{content:"\2197" / "";margin-left:.25em;font-weight:400
 .soon .ways .src a{font-weight:400;color:var(--muted)}
 .soon .ways .src a.demo{display:inline-flex;align-items:center;min-height:32px;margin-left:12px;padding:0 10px;font-size:14px;font-weight:700;text-decoration:none;border:2px solid var(--berry);color:var(--ink)}
 .soon .ways .src a.demo:hover{background:var(--berry);color:#fff}
+.heart{color:var(--berry)}
