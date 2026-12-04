@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#1b1f22">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="JCrafts">
-<meta property="og:title" content="{{ t.h1_before }} Joomla{{ t.h1_after }}">
+<meta property="og:title" content="{{ title if title else t.h1_before + " Joomla" + t.h1_after }}">
 <meta property="og:description" content="{{ t.description }}">
 <meta property="og:url" content="{{ site.url }}{{ og_path }}">
 <meta property="og:locale" content="{{ "de_DE" if lang == "de" else "en_GB" }}">

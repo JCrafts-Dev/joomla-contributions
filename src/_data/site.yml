@@ -7,7 +7,8 @@ links:
   home: https://jcrafts.dev/
   contact: https://jcrafts.dev/kontakt
   imprint: https://jcrafts.dev/impressum
-  privacy: https://jcrafts.dev/datenschutz
+  # Privacy policy of the main site; this site has its own (/de/datenschutz/, /en/privacy/).
+  privacy_main: https://jcrafts.dev/datenschutz
   contributions: https://jcrafts.dev/lets-contribute-joomla-github-zum-mitmachen
   poweredby: https://simplysmart-it.de
   # Joomla community chat; direct message link = <mattermost_url>/messages/@<mattermost_handle>.

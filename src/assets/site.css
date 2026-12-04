@@ -117,3 +117,10 @@ a[target="_blank"]::after{content:"\2197" / "";margin-left:.25em;font-weight:400
 .soon .ways .src a.demo{display:inline-flex;align-items:center;min-height:32px;margin-left:12px;padding:0 10px;font-size:14px;font-weight:700;text-decoration:none;border:2px solid var(--berry);color:var(--ink)}
 .soon .ways .src a.demo:hover{background:var(--berry);color:#fff}
 .heart{color:var(--berry)}
+/* Text pages (privacy) */
+.legal h1{margin-bottom:.4em}
+.legal h2{font-size:clamp(22px,2.4vw,28px);margin:1.8em 0 .5em}
+.legal h3{font-size:1.1em;margin:1.4em 0 .4em}
+.legal ul{padding-left:1.2em;max-width:66ch;margin:0 0 1em}
+.legal li{margin-bottom:.3em}
+.legal .meta{color:var(--muted)}

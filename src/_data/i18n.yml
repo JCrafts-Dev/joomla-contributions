@@ -71,6 +71,7 @@ de:
   contact: Kontakt
   imprint: Impressum
   privacy: Datenschutz
+  privacy_url: /de/datenschutz/
   disclaimer: Martina Scholz - JCrafts und diese Seite (contribute.jcrafts.dev) sind nicht mit dem Joomla! Project™ verbunden oder werden von diesem unterstützt. Jegliche Produkte und Dienstleistungen, die über diese Seite angeboten werden, werden nicht vom Joomla! Project oder Open Source Matters, Inc. unterstützt oder garantiert. Die Verwendung des Namens Joomla!®, des Symbols, des Logos und der zugehörigen Warenzeichen ist unter einer eingeschränkten Lizenz erlaubt, die von Open Source Matters, Inc. gewährt wird.
 en:
   locale: en
@@ -144,4 +145,5 @@ en:
   contact: Contact
   imprint: Legal notice
   privacy: Privacy
+  privacy_url: /en/privacy/
   disclaimer: Martina Scholz - JCrafts and this site (contribute.jcrafts.dev) is not affiliated with or endorsed by The Joomla! Project™. Any products and services provided through this site are not supported or warrantied by The Joomla! Project or Open Source Matters, Inc. Use of the Joomla!® name, symbol, logo and related trademarks is permitted under a limited license granted by Open Source Matters, Inc.

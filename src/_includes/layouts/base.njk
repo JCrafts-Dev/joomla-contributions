@@ -1,17 +1,21 @@
 {%- set t = i18n[lang] -%}
 {%- set other = "en" if lang == "de" else "de" -%}
+{#- alt: this page in each language; pages other than the start page set it in their front matter. -#}
+{%- set alt = alt or { de: "/de/", en: "/en/" } -%}
 <!DOCTYPE html>
 <html lang="{{ lang }}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ t.title }}</title>
+<title>{{ (title + " – JCrafts") if title else t.title }}</title>
 <meta name="description" content="{{ t.description }}">
-<link rel="canonical" href="{{ site.url }}/{{ lang }}/">
-<link rel="alternate" hreflang="de" href="{{ site.url }}/de/">
-<link rel="alternate" hreflang="en" href="{{ site.url }}/en/">
+<link rel="canonical" href="{{ site.url }}{{ alt[lang] }}">
+<link rel="alternate" hreflang="de" href="{{ site.url }}{{ alt.de }}">
+<link rel="alternate" hreflang="en" href="{{ site.url }}{{ alt.en }}">
+{%- if not title %}
 <link rel="alternate" hreflang="x-default" href="{{ site.url }}/">
-{%- set og_path = "/" + lang + "/" %}
+{%- endif %}
+{%- set og_path = alt[lang] %}
 {% include "partials/head-meta.njk" %}
 <script>try{var m=localStorage.getItem('jc-theme');if(m)document.documentElement.dataset.theme=m}catch(e){}</script>
 <link rel="stylesheet" href="/assets/site.css">
@@ -33,8 +37,8 @@
         <span class="vh">{{ t.langswitch }}</span>
       </summary>
       <ul>
-        <li><a href="/de/" hreflang="de" lang="de" data-lang="de"{% if lang == "de" %} aria-current="page"{% endif %}>Deutsch</a></li>
-        <li><a href="/en/" hreflang="en" lang="en" data-lang="en"{% if lang == "en" %} aria-current="page"{% endif %}>English</a></li>
+        <li><a href="{{ alt.de }}" hreflang="de" lang="de" data-lang="de"{% if lang == "de" %} aria-current="page"{% endif %}>Deutsch</a></li>
+        <li><a href="{{ alt.en }}" hreflang="en" lang="en" data-lang="en"{% if lang == "en" %} aria-current="page"{% endif %}>English</a></li>
       </ul>
     </details>
   </div>
@@ -52,7 +56,7 @@
     </nav>
     <nav aria-label="{{ t.legal_nav }}">
       <a href="{{ site.links.imprint }}">{{ t.imprint }}</a>
-      <a href="{{ site.links.privacy }}">{{ t.privacy }}</a>
+      <a href="{{ t.privacy_url }}"{% if page.url == t.privacy_url %} aria-current="page"{% endif %}>{{ t.privacy }}</a>
     </nav>
   </div>
   <div class="fbar">
