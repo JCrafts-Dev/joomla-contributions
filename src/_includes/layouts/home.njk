@@ -64,7 +64,7 @@ layout: layouts/base.njk
     <ul class="ways">
       <li><a href="https://github.com/{{ site.repo }}/pulls/{{ site.github_author }}">{{ t.ask_github }}</a><span>{{ t.ask_github_note }}</span></li>
       {%- if site.links.mattermost_url and site.links.mattermost_handle %}
-      <li><a href="{{ site.links.mattermost_url }}">Mattermost: @{{ site.links.mattermost_handle }}</a><span>{{ t.ask_mattermost_note }}</span></li>
+      <li><a href="{{ site.links.mattermost_url }}/messages/@{{ site.links.mattermost_handle }}">{{ t.ask_mattermost }} @{{ site.links.mattermost_handle }}</a><span>{{ t.ask_mattermost_note }}</span></li>
       {%- endif %}
       <li><a href="{{ site.links.contact }}">{{ t.ask_contact }}</a><span>{{ t.ask_contact_note }}</span></li>
     </ul>
@@ -81,6 +81,9 @@ layout: layouts/base.njk
     <div class="ctas">
       <a class="btn cta" href="{{ site.links.contact }}">{{ t.fund_btn }}</a>
       {%- if site.links.payment %}<a class="btn" href="{{ site.links.payment }}">{{ t.fund_pay }}</a>{% endif %}
+      {%- if site.links.joomla_sponsor %}
+      <p class="also">{{ t.fund_joomla_q }} <a href="{{ site.links.joomla_sponsor }}">{{ t.fund_joomla }}</a></p>
+      {%- endif %}
     </div>
   </div>
 </section>

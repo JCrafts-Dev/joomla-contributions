@@ -10,11 +10,14 @@ links:
   privacy: https://jcrafts.dev/datenschutz
   contributions: https://jcrafts.dev/lets-contribute-joomla-github-zum-mitmachen
   poweredby: https://simplysmart-it.de
-  # Chat for questions about a pull request. Empty: the entry is hidden.
-  mattermost_url: ""
-  mattermost_handle: ""
+  # Joomla community chat; direct message link = <mattermost_url>/messages/@<mattermost_handle>.
+  # Empty handle: the entry is hidden.
+  mattermost_url: https://joomlacommunity.cloud.mattermost.com/main
+  mattermost_handle: martina-scholz
   # Later, e.g. a Stripe Payment Link. Empty: only the contact button is shown.
   payment: ""
+  # Sponsoring for the Joomla project itself; empty hides the line
+  joomla_sponsor: https://github.com/sponsors/joomla
 testing:
   playground: https://joomla-projects.github.io/joomla-playground/
   playground_pr: https://joomla-projects.github.io/joomla-playground/?pr=

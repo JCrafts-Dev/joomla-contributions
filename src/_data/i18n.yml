@@ -42,7 +42,8 @@ de:
   ask_text: Du kommst beim Testen nicht weiter oder etwas ist unklar? Frag einfach, ich antworte gern, auch auf kleine Fragen.
   ask_github: Im Pull Request auf GitHub kommentieren
   ask_github_note: öffentlich, so hilft die Antwort auch anderen
-  ask_mattermost_note: im Joomla-Chat
+  ask_mattermost: Direktnachricht im Joomla-Mattermost an
+  ask_mattermost_note: Anmeldung mit einem kostenlosen Joomla-Identity-Konto
   ask_contact: Kontaktformular auf jcrafts.dev
   ask_contact_note: wenn es lieber persönlich sein soll
   fund_h2: Diese Arbeit braucht finanzierte Entwicklungszeit.
@@ -50,6 +51,8 @@ de:
   fund_nomerge: Sponsoring finanziert die Arbeit, garantiert aber nicht, dass ein Pull Request übernommen wird. Darüber entscheiden das Joomla-Projekt und die Community.
   fund_btn: Entwicklung finanzieren
   fund_pay: Direkt bezahlen
+  fund_joomla_q: Sie möchten lieber das Joomla-Projekt als Ganzes unterstützen?
+  fund_joomla: Joomla direkt sponsern
   thanks_h2: Danke
   thanks_financial: Finanzielle Unterstützung
   thanks_financial_text: Vielen Dank, dass ihr Joomla unterstützt!
@@ -104,7 +107,8 @@ en:
   ask_text: Stuck while testing or something is unclear? Just ask, I am happy to answer, small questions included.
   ask_github: Comment on the pull request on GitHub
   ask_github_note: public, so the answer helps others too
-  ask_mattermost_note: in the Joomla chat
+  ask_mattermost: Direct message in the Joomla Mattermost to
+  ask_mattermost_note: log in with a free Joomla Identity account
   ask_contact: Contact form on jcrafts.dev
   ask_contact_note: if you prefer to ask privately
   fund_h2: This work needs funded development time.
@@ -112,6 +116,8 @@ en:
   fund_nomerge: Sponsoring funds the work; it does not guarantee that a pull request is merged. That decision rests with the Joomla project and its community.
   fund_btn: Fund development
   fund_pay: Pay directly
+  fund_joomla_q: Prefer to support the Joomla project as a whole?
+  fund_joomla: Sponsor Joomla directly
   thanks_h2: Thank you
   thanks_financial: Financial support
   thanks_financial_text: Thank you very much for supporting Joomla!

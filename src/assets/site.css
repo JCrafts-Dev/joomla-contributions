@@ -95,6 +95,7 @@ p{margin:0 0 1em;max-width:66ch}
 .btn:hover{background:#fff}
 .report{margin-top:16px;font-size:16px}
 .two{display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:16px 40px;align-items:end}
+.also{margin:14px 0 0;max-width:24em;font-size:.95em}
 footer{border-top:1px solid var(--line)}
 .fnav{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 24px;padding:22px max(5vw,16px)}
 .fnav nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 24px}

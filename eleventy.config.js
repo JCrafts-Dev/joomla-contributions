@@ -4,7 +4,6 @@ export default function (eleventyConfig) {
   eleventyConfig.addDataExtension("yml,yaml", (contents) => loadYaml(contents));
 
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
-  eleventyConfig.addPassthroughCopy({ "src/CNAME": "CNAME" });
 
   // Pick the text for the current language from a { de, en } object.
   eleventyConfig.addFilter("t", (value, lang) => {
