@@ -74,7 +74,8 @@ p{margin:0 0 1em;max-width:66ch}
 .p-green{--pa:#80d85e;--ph:light-dark(#f4fcf1,color-mix(in srgb,#80d85e 10%,#14171a));--pi:var(--ink)}
 .p-yellow{--pa:#f6cb2c;--ph:light-dark(#fffbed,color-mix(in srgb,#f6cb2c 10%,#14171a));--pi:var(--ink)}
 .p-cyan{--pa:#28bfd9;--ph:light-dark(#e7fbff,color-mix(in srgb,#28bfd9 10%,#14171a));--pi:var(--ink)}
-.hair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:1px;background:color-mix(in srgb,var(--pa) 55%,var(--line));border:1px solid color-mix(in srgb,var(--pa) 55%,var(--line));margin-top:18px}
+.hair{display:grid;grid-template-columns:minmax(0,1fr);gap:1px;background:color-mix(in srgb,var(--pa) 55%,var(--line));border:1px solid color-mix(in srgb,var(--pa) 55%,var(--line));margin-top:18px}
+@media(min-width:900px){.hair{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .hair>*{background:var(--card);padding:18px 20px;display:flex;flex-direction:column}
 .hair p{margin-bottom:.8em;font-size:16px}
 .hair a.go{margin-top:auto;font-weight:700}
