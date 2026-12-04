@@ -19,6 +19,7 @@ de:
   btn_playground: Im Playground testen
   btn_report: Test melden
   not_testable: Noch nicht testbar
+  paused: Derzeit nicht testbar
   empty: Gerade ist kein Pull Request offen. Mehr zu meiner Arbeit für Joomla steht auf jcrafts.dev.
   updated: Stand
   status:
@@ -84,6 +85,7 @@ en:
   btn_playground: Test in Playground
   btn_report: Report test
   not_testable: Not testable yet
+  paused: Not testable right now
   empty: No pull request is open right now. More about my work for Joomla is on jcrafts.dev.
   updated: Updated
   status:

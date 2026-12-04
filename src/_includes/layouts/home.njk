@@ -26,6 +26,8 @@ layout: layouts/base.njk
           <div class="acts">
             {%- if gh.status == "draft" %}
             <span class="off">{{ t.not_testable }}</span>
+            {%- elif gh.status == "changes" %}
+            <span class="off">{{ t.paused }}</span>
             {%- else %}
             <a class="pri" href="{{ site.testing.playground_pr }}{{ item.number }}">{{ t.btn_playground }}<span class="vh"> #{{ item.number }}</span></a>
             <a href="{{ site.testing.tracker_pr }}{{ item.number }}">{{ t.btn_report }}<span class="vh"> #{{ item.number }}</span></a>
