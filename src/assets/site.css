@@ -15,7 +15,7 @@ a{color:inherit}
 .wrap{max-width:1040px;margin:0 auto}
 .band{padding-block:clamp(40px,6vw,80px);padding-inline:max(5vw,16px)}
 h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.1;text-wrap:balance;margin:0}
-h1{font-size:clamp(34px,5vw,52px)}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.25}
 h2{font-size:clamp(26px,3.2vw,36px);margin-bottom:.65em}
 h3{font-size:18px;margin-bottom:.4em}
 p{margin:0 0 1em;max-width:66ch}
@@ -103,18 +103,18 @@ footer{border-top:1px solid var(--line)}
 .fbar{background:var(--yellow);color:#14171a;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:center;padding:18px 16px;font-size:14px}
 .disc{max-width:1040px;margin:0 auto;padding:14px max(5vw,16px) 22px;font-size:13px;line-height:1.5;color:var(--muted);text-align:center}
 .fbar svg{height:22px;width:auto;display:block;color:#14171a}
+@media(max-width:960px){.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){
 .row{grid-template-columns:4.6em minmax(0,1fr)}
-.acts{grid-column:1/-1;justify-content:flex-start}
-.two{grid-template-columns:minmax(0,1fr)}
+.acts{grid-column:1/-1;justify-content:flex-start;margin-top:10px}
 .brand span:not(.vh){display:none}
 .tbtn .lbl{display:none}}
 a[target="_blank"]::after{content:"\2197" / "";margin-left:.25em;font-weight:400}
 .soon .ways li{display:block}
 .soon .ways li>b{display:block;font-size:17px}
-.soon .ways .src{display:block;margin-top:2px;font-size:15px}
-.soon .ways .src a{font-weight:400;color:var(--muted)}
-.soon .ways .src a.demo{display:inline-flex;align-items:center;min-height:32px;margin-left:12px;padding:0 10px;font-size:14px;font-weight:700;text-decoration:none;border:2px solid var(--berry);color:var(--ink)}
+.soon .ways .src{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:4px;font-size:15px}
+.soon .ways .src a{display:inline-block;padding:5px 0;font-weight:400;color:var(--muted)}
+.soon .ways .src a.demo{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;font-size:14px;font-weight:700;text-decoration:none;border:2px solid var(--berry);color:var(--ink)}
 .soon .ways .src a.demo:hover{background:var(--berry);color:#fff}
 .heart{color:var(--berry)}
 /* Text pages (privacy) */
