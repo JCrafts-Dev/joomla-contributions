@@ -8,8 +8,8 @@ de:
   skip: Zum Inhalt springen
   title: Offene Joomla-Pull-Requests – JCrafts
   description: Offene Pull Requests von Martina Scholz (JCrafts) für den Joomla-Core, bereit zum Testen.
-  h1_before: Meine Beiträge zu
-  h1_after: ", bereit zum Testen"
+  h1_before: Meine Arbeit am
+  h1_after: "-Core, bereit zum Testen"
   lead: Hier stehen alle Änderungen, die ich gerade für den Joomla-Core entwickle und die noch Tests und Unterstützung brauchen. Zusammengehörige Pull Requests sind gruppiert. Jeder Test hilft.
   jump_test: Mit Tests unterstützen
   jump_fund: Entwicklung finanzieren
@@ -49,7 +49,7 @@ de:
   ask_contact_note: wenn es lieber persönlich sein soll
   fund_h2: Diese Arbeit braucht finanzierte Entwicklungszeit.
   fund_text: Entwicklung, Tests, Review-Runden und das Nachziehen an neue Joomla-Versionen sind nur möglich, wenn Unternehmen und Organisationen, die davon profitieren, Entwicklerstunden finanzieren. Sie erhalten eine Rechnung und werden auf Wunsch als Sponsor genannt.
-  fund_project: Auch als gemeinsames Projekt möglich. Brauchen Sie eine Funktion für Ihre eigene Website oder ein Kundenprojekt, setzen wir das Projekt gemeinsam um und prüfen dabei, ob sich die Funktion auch als Beitrag zum Joomla-Core eignet. Sie bekommen die Lösung für Ihr Projekt, und im besten Fall profitiert die ganze Community mit.
+  fund_project: Auch als gemeinsames Projekt möglich. Brauchen Sie eine Funktion für Ihre eigene Website oder ein Kundenprojekt, setzen wir das Projekt gemeinsam um und prüfen dabei, ob sich die Funktion auch für den Joomla-Core eignet. Sie bekommen die Lösung für Ihr Projekt, und im besten Fall profitiert die ganze Community mit.
   fund_nomerge: Sponsoring finanziert die Arbeit, garantiert aber nicht, dass ein Pull Request übernommen wird. Darüber entscheiden das Joomla-Projekt und die Community.
   fund_btn: Entwicklung finanzieren
   fund_pay: Direkt bezahlen

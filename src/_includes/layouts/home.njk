@@ -5,7 +5,7 @@ layout: layouts/base.njk
 {%- set chip = { tests: "c-wait", changes: "c-warn", conflict: "c-warn", rtc: "c-ok", draft: "c-draft", unknown: "c-draft" } -%}
 <section class="band" id="prs">
   <div class="wrap">
-    <h1>{{ t.h1_before }} <span class="uy">Joomla</span>{{ t.h1_after }}</h1>
+    <h1>{{ t.h1_before }} <span class="uy">Joomla</span>{{ t.h1_after | replace("-", "‑") }}</h1>
     <p class="lead">{{ t.lead }}</p>
     <div class="jump"><a href="#testen">{{ t.jump_test }}</a><a href="#sponsoring">{{ t.jump_fund }}</a></div>
 
