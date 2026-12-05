@@ -59,6 +59,21 @@ upcoming:
     ref: LadySolveig/joomla-cms#21
     url: https://github.com/LadySolveig/joomla-cms/pull/21
   - title:
+      de: "Kontakte: Menüeintragstyp „Eigenen Kontakt bearbeiten“"
+      en: "Contacts: menu item type “Edit My Contact”"
+    ref: LadySolveig/joomla-cms#23
+    url: https://github.com/LadySolveig/joomla-cms/pull/23
+  - title:
+      de: "Kontakte: Feldoptionen für die Bearbeitung im Frontend mit „Eigene bearbeiten“"
+      en: "Contacts: field options for frontend editing with “Edit Own”"
+    ref: LadySolveig/joomla-cms#25
+    url: https://github.com/LadySolveig/joomla-cms/pull/25
+  - title:
+      de: "Kontakte: Stapelverarbeitung „Verknüpfter Benutzer wird Ersteller“"
+      en: "Contacts: batch option “Linked user becomes creator”"
+    ref: LadySolveig/joomla-cms#24
+    url: https://github.com/LadySolveig/joomla-cms/pull/24
+  - title:
       de: "Befehlspalette im Administrator: Menüpunkte und Aktionen per Tastatur finden"
       en: "Command palette in the administrator: find menu items and actions by keyboard"
     ref: LadySolveig/joomla-cms#18
