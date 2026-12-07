@@ -24,6 +24,29 @@ groups:
           de: Neues Feld „Beitrag“
           en: New custom field “Article”
 
+  - id: contact
+    title:
+      de: Kontakt-Funktionen
+      en: Contact features
+    sponsor: { name: webgras.at, url: "https://www.webgras.at/" }
+    prs:
+      - number: 49033
+        title:
+          de: "Contact Creator: mehr Optionen beim automatischen Anlegen von Kontakten"
+          en: "Contact Creator: more options when contacts are created automatically"
+      - number: 49034
+        title:
+          de: "Contact Creator: Kontakte über das Kontakt-Model speichern"
+          en: "Contact Creator: save contacts through the contact model"
+      - number: 49035
+        title:
+          de: "Kontakte: Menüeintragstyp „Eigenen Kontakt bearbeiten“"
+          en: "Contacts: menu item type “Edit My Contact”"
+      - number: 49037
+        title:
+          de: "Kontakte: Feldoptionen für die Bearbeitung im Frontend mit „Eigene bearbeiten“"
+          en: "Contacts: field options for frontend editing with “Edit Own”"
+
   - id: other
     title:
       de: Weitere
@@ -55,26 +78,6 @@ upcoming:
           en: New custom field “Contact”
         ref: LadySolveig/joomla-cms#22
         url: https://github.com/LadySolveig/joomla-cms/pull/22
-      - title:
-          de: "Contact Creator: mehr Optionen beim automatischen Anlegen von Kontakten"
-          en: "Contact Creator: more options when contacts are created automatically"
-        ref: LadySolveig/joomla-cms#20
-        url: https://github.com/LadySolveig/joomla-cms/pull/20
-      - title:
-          de: "Contact Creator: Kontakte über das Kontakt-Model speichern"
-          en: "Contact Creator: save contacts through the contact model"
-        ref: LadySolveig/joomla-cms#21
-        url: https://github.com/LadySolveig/joomla-cms/pull/21
-      - title:
-          de: "Kontakte: Menüeintragstyp „Eigenen Kontakt bearbeiten“"
-          en: "Contacts: menu item type “Edit My Contact”"
-        ref: LadySolveig/joomla-cms#23
-        url: https://github.com/LadySolveig/joomla-cms/pull/23
-      - title:
-          de: "Kontakte: Feldoptionen für die Bearbeitung im Frontend mit „Eigene bearbeiten“"
-          en: "Contacts: field options for frontend editing with “Edit Own”"
-        ref: LadySolveig/joomla-cms#25
-        url: https://github.com/LadySolveig/joomla-cms/pull/25
       - title:
           de: "Kontakte: Stapelverarbeitung „Verknüpfter Benutzer wird Ersteller“"
           en: "Contacts: batch option “Linked user becomes creator”"
