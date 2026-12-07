@@ -73,5 +73,65 @@
       "PR-6.2-dev"
     ],
     "status": "tests"
+  },
+  "49033": {
+    "number": 49033,
+    "title": "[6.3] Contact Creator: new options",
+    "url": "https://github.com/joomla/joomla-cms/pull/49033",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "base": "6.3-dev",
+    "labels": [
+      "Unit/System Tests",
+      "Language Change",
+      "PR-6.3-dev"
+    ],
+    "status": "draft"
+  },
+  "49034": {
+    "number": 49034,
+    "title": "[6.3] Contact Creator: save contacts through the contact model",
+    "url": "https://github.com/joomla/joomla-cms/pull/49034",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "base": "6.3-dev",
+    "labels": [
+      "Unit/System Tests",
+      "Language Change",
+      "PR-6.3-dev"
+    ],
+    "status": "draft"
+  },
+  "49035": {
+    "number": 49035,
+    "title": "[6.3] Contacts: menu item type \"Edit My Contact\"",
+    "url": "https://github.com/joomla/joomla-cms/pull/49035",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "base": "6.3-dev",
+    "labels": [
+      "Unit/System Tests",
+      "Language Change",
+      "PR-6.3-dev"
+    ],
+    "status": "draft"
+  },
+  "49037": {
+    "number": 49037,
+    "title": " [6.3] Contacts: field options for frontend editing with Edit Own",
+    "url": "https://github.com/joomla/joomla-cms/pull/49037",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "base": "6.3-dev",
+    "labels": [
+      "Unit/System Tests",
+      "Language Change",
+      "PR-6.3-dev"
+    ],
+    "status": "draft"
   }
 }
