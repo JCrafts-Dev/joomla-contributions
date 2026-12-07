@@ -8,7 +8,7 @@ alt: { de: /de/datenschutz/, en: /en/privacy/ }
 ---
 # Privacy policy
 
-This privacy policy applies to **contribute.jcrafts.dev**. For the main site, the [privacy policy of jcrafts.dev](https://jcrafts.dev/datenschutz) applies. This is a translation; if in doubt, the [German version](/de/datenschutz/) prevails.
+This privacy policy applies to **contribute.jcrafts.dev**. For the main site, the [privacy policy of jcrafts.dev](https://jcrafts.dev/en/privacy-policy) applies. This is a translation; if in doubt, the [German version](/de/datenschutz/) prevails.
 
 ## 1. Privacy at a glance
 
@@ -51,7 +51,7 @@ Hadergasse 32\
 97469 Gochsheim, Germany
 
 Phone: +49 (0) 9721 5386043\
-Contact: [contact form on jcrafts.dev](https://jcrafts.dev/en/contact), further details in the [legal notice](https://jcrafts.dev/impressum)
+Contact: [contact form on jcrafts.dev](https://jcrafts.dev/en/contact), further details in the [legal notice](https://jcrafts.dev/en/site-notice)
 
 The controller is the natural or legal person who, alone or jointly with others, decides on the purposes and means of processing personal data.
 
@@ -97,6 +97,6 @@ This website links to other services, for example GitHub, the Joomla Playground,
 
 ### Contact and project enquiries
 
-This website has no contact form of its own. Enquiries, including about joint projects, go through the contact form on jcrafts.dev. The [privacy policy of jcrafts.dev](https://jcrafts.dev/datenschutz) applies there.
+This website has no contact form of its own. Enquiries, including about joint projects, go through the contact form on jcrafts.dev. The [privacy policy of jcrafts.dev](https://jcrafts.dev/en/privacy-policy) applies there.
 
 <p class="meta">Last updated: December 2026</p>

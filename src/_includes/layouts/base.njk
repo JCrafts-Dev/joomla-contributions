@@ -55,7 +55,7 @@
       <a href="{{ site.links.contact | t(lang) }}">{{ t.contact }}</a>
     </nav>
     <nav aria-label="{{ t.legal_nav }}">
-      <a href="{{ site.links.imprint }}">{{ t.imprint }}</a>
+      <a href="{{ site.links.imprint | t(lang) }}">{{ t.imprint }}</a>
       <a href="{{ t.privacy_url }}"{% if page.url == t.privacy_url %} aria-current="page"{% endif %}>{{ t.privacy }}</a>
     </nav>
   </div>
