@@ -12,10 +12,8 @@ de:
   h1_after: "-Core, bereit zum Testen"
   lead: Hier stehen alle Änderungen, die ich gerade für den Joomla-Core entwickle und die noch Tests und Unterstützung brauchen. Zusammengehörige Pull Requests sind gruppiert. Jeder Test hilft.
   jump_test: Mit Tests unterstützen
-  jump_fund: Entwicklung finanzieren
-  sponsored_by: Gefördert von
-  no_sponsor: Noch ohne Sponsor.
-  become_sponsor: Sponsor werden
+  jump_fund: Gemeinsames Projekt besprechen
+  sponsored_by: In Zusammenarbeit mit
   btn_playground: Im Playground testen
   btn_report: Test melden
   not_testable: Noch nicht testbar
@@ -47,25 +45,25 @@ de:
   ask_mattermost_note: Anmeldung mit einem kostenlosen Joomla-Identity-Konto
   ask_contact: Kontaktformular auf jcrafts.dev
   ask_contact_note: wenn es lieber persönlich sein soll
-  fund_h2: Diese Arbeit braucht finanzierte Entwicklungszeit.
-  fund_text: Entwicklung, Tests, Review-Runden und das Nachziehen an neue Joomla-Versionen sind nur möglich, wenn Unternehmen und Organisationen, die davon profitieren, Entwicklerstunden finanzieren. Sie erhalten eine Rechnung und werden auf Wunsch als Sponsor genannt.
-  fund_project: Auch als gemeinsames Projekt möglich. Brauchen Sie eine Funktion für Ihre eigene Website oder ein Kundenprojekt, setzen wir das Projekt gemeinsam um und prüfen dabei, ob sich die Funktion auch für den Joomla-Core eignet. Sie bekommen die Lösung für Ihr Projekt, und im besten Fall profitiert die ganze Community mit.
-  fund_nomerge: Sponsoring finanziert die Arbeit, garantiert aber nicht, dass ein Pull Request übernommen wird. Darüber entscheiden das Joomla-Projekt und die Community.
-  fund_btn: Entwicklung finanzieren
+  fund_h2: Ihr Projekt. Ein Beitrag zum Joomla-Core.
+  fund_text: Die meisten dieser Pull Requests sind aus echten Projekten entstanden. Brauchen Sie eine Funktion oder einen Bugfix für Ihre eigene Website oder ein Kundenprojekt? Dann setzen wir das als gemeinsames Projekt um und prüfen dabei, ob sich die Lösung auch für den Joomla-Core eignet.
+  fund_project: Für Sie bleibt es ein normaler Auftrag mit Rechnung, den Pull Request übernehme ich. Wird er aufgenommen, müssen Sie keine Sonderlösung mehr bei jedem Update nachziehen, und die ganze Community profitiert mit.
+  fund_nomerge: Über die Aufnahme in den Core entscheiden das Joomla-Projekt und die Community. Die Lösung für Ihr Projekt bekommen Sie in jedem Fall.
+  fund_btn: Gemeinsames Projekt besprechen
   fund_pay: Direkt bezahlen
   fund_joomla_q: Sie möchten lieber das Joomla-Projekt als Ganzes unterstützen?
   fund_joomla: Joomla direkt sponsern
   soon_h2: Stay tuned – bereits in Vorbereitung
   soon_text: Diese Änderungen sind in Arbeit, aber noch nicht im Joomla-Core eingereicht. Testen ist noch nicht möglich.
-  soon_invite: Ich freue mich über <a href="#fragen">Feedback</a> und über Sponsoren, die die Entwicklung <a href="#sponsoring">mitfinanzieren</a>.
+  soon_invite: Ich freue mich über <a href="#fragen">Feedback</a> und über <a href="#sponsoring">gemeinsame Projekte</a>, die diese und zukünftige Entwicklungen voranbringen.
   newtab: (öffnet in neuem Tab)
   demo: Demo ansehen
   og_image: ["Tester gesucht:", "Neues für den Joomla-Core"]
   thanks_h2: Danke
-  thanks_financial: Finanzielle Unterstützung
-  thanks_financial_text: Vielen Dank, dass ihr meine Arbeit am Joomla-Core unterstützt!
-  thanks_become: Selbst Sponsor werden →
-  thanks_support: Support
+  thanks_financial: Projektpartner und Unterstützer
+  thanks_financial_text: Vielen Dank für die Projekte, die diese Beiträge zum Joomla-Core möglich machen!
+  thanks_become: Gemeinsames Projekt besprechen →
+  thanks_support: Support aus der Community
   footer_nav: Fußzeile
   legal_nav: Rechtliches
   contact: Kontakt
@@ -86,10 +84,8 @@ en:
   h1_after: ", ready for testing"
   lead: These are all changes I am currently developing for the Joomla core that still need tests and support. Related pull requests are grouped. Every test helps.
   jump_test: Support with testing
-  jump_fund: Fund development
-  sponsored_by: Sponsored by
-  no_sponsor: No sponsor yet.
-  become_sponsor: Become a sponsor
+  jump_fund: Discuss a joint project
+  sponsored_by: In collaboration with
   btn_playground: Test in Playground
   btn_report: Report test
   not_testable: Not testable yet
@@ -121,25 +117,25 @@ en:
   ask_mattermost_note: log in with a free Joomla Identity account
   ask_contact: Contact form on jcrafts.dev
   ask_contact_note: if you prefer to ask privately
-  fund_h2: This work needs funded development time.
-  fund_text: Development, tests, review rounds and keeping up with new Joomla versions are only possible when companies and organisations that benefit fund developer hours. You receive an invoice and, if you like, are named as a sponsor.
-  fund_project: This also works as a joint project. If you need a feature for your own site or a client project, we carry out the project together and check along the way whether the feature is also a good fit for a Joomla core contribution. You get the solution for your project, and at best the whole community benefits too.
-  fund_nomerge: Sponsoring funds the work; it does not guarantee that a pull request is merged. That decision rests with the Joomla project and its community.
-  fund_btn: Fund development
+  fund_h2: Your project. A contribution to the Joomla core.
+  fund_text: Most of these pull requests grew out of real projects. Do you need a feature or a bug fix for your own site or a client project? Then we carry it out as a joint project and check along the way whether the solution is also a good fit for the Joomla core.
+  fund_project: For you it remains a regular commission with an invoice; I take care of the pull request. Once it is merged, you no longer have to rework a custom solution with every update, and the whole community benefits too.
+  fund_nomerge: Whether a solution is accepted into the core is decided by the Joomla project and its community. You get the solution for your project in any case.
+  fund_btn: Discuss a joint project
   fund_pay: Pay directly
   fund_joomla_q: Prefer to support the Joomla project as a whole?
   fund_joomla: Sponsor Joomla directly
   soon_h2: Stay tuned – already in the works
   soon_text: These changes are in progress but not yet submitted to the Joomla core. They cannot be tested yet.
-  soon_invite: I welcome <a href="#fragen">feedback</a>, and sponsors who help <a href="#sponsoring">fund the development</a>.
+  soon_invite: I welcome <a href="#fragen">feedback</a>, and <a href="#sponsoring">joint projects</a> that move this and future development forward.
   newtab: (opens in a new tab)
   demo: View demo
   og_image: ["Testers wanted:", "New for the Joomla core"]
   thanks_h2: Thank you
-  thanks_financial: Financial support
-  thanks_financial_text: Thank you for supporting my work on the Joomla core!
-  thanks_become: Become a sponsor →
-  thanks_support: Support
+  thanks_financial: Project partners and supporters
+  thanks_financial_text: Thank you for the projects that make these contributions to the Joomla core possible!
+  thanks_become: Discuss a joint project →
+  thanks_support: Support from the community
   footer_nav: Footer
   legal_nav: Legal
   contact: Contact

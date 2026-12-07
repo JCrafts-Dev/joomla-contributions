@@ -5,7 +5,10 @@ github_author: LadySolveig
 repo: joomla/joomla-cms
 links:
   home: https://jcrafts.dev/
-  contact: https://jcrafts.dev/kontakt
+  # Per language; the English pages link to the English contact form.
+  contact:
+    de: https://jcrafts.dev/kontakt
+    en: https://jcrafts.dev/en/contact
   imprint: https://jcrafts.dev/impressum
   # Privacy policy of the main site; this site has its own (/de/datenschutz/, /en/privacy/).
   privacy_main: https://jcrafts.dev/datenschutz

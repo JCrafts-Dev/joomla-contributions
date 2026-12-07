@@ -10,7 +10,7 @@ Built with [Eleventy](https://www.11ty.dev/) and deployed to GitHub Pages.
 Edit `src/_data/prs.yml`:
 
 - Add the pull request to a group, in test order, with a short title in German and English.
-- Set `sponsor: { name: ..., url: ... }` on a group or a single pull request, or leave `null`.
+- Set `sponsor: { name: ..., url: ... }` (the project partner, shown as “In collaboration with”) on a group or a single pull request, or leave `null` for our own work.
 
 Only pull requests that GitHub reports as open are shown. Merged or closed ones drop off the
 page with the next build; their entry in `prs.yml` can stay or be removed.

@@ -52,7 +52,7 @@
   <div class="fnav">
     <nav aria-label="{{ t.footer_nav }}">
       <a href="{{ site.links.contributions }}">Let's contribute!</a>
-      <a href="{{ site.links.contact }}">{{ t.contact }}</a>
+      <a href="{{ site.links.contact | t(lang) }}">{{ t.contact }}</a>
     </nav>
     <nav aria-label="{{ t.legal_nav }}">
       <a href="{{ site.links.imprint }}">{{ t.imprint }}</a>

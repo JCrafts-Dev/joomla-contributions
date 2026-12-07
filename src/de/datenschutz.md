@@ -93,10 +93,10 @@ Den Status der Pull Requests ruft die Website beim Erstellen der Seite auf GitHu
 
 ### Links zu anderen Websites
 
-Diese Website verlinkt auf andere Angebote, zum Beispiel GitHub, den Joomla Playground, issues.joomla.org, manual.joomla.org, joomla.org, den Joomla-Community-Chat (Mattermost) und die Websites von Sponsoren. Daten werden erst übertragen, wenn Sie einen solchen Link anklicken. Ab dann gilt die Datenschutzerklärung des jeweiligen Anbieters.
+Diese Website verlinkt auf andere Angebote, zum Beispiel GitHub, den Joomla Playground, issues.joomla.org, manual.joomla.org, joomla.org, den Joomla-Community-Chat (Mattermost) und die Websites von Projektpartnern. Daten werden erst übertragen, wenn Sie einen solchen Link anklicken. Ab dann gilt die Datenschutzerklärung des jeweiligen Anbieters.
 
-### Kontakt und Sponsoring-Anfragen
+### Kontakt und Projektanfragen
 
-Diese Website hat kein eigenes Kontaktformular. Anfragen, auch zum Sponsoring, laufen über das Kontaktformular auf jcrafts.dev. Dafür gilt die [Datenschutzerklärung von jcrafts.dev](https://jcrafts.dev/datenschutz).
+Diese Website hat kein eigenes Kontaktformular. Anfragen, auch zu gemeinsamen Projekten, laufen über das Kontaktformular auf jcrafts.dev. Dafür gilt die [Datenschutzerklärung von jcrafts.dev](https://jcrafts.dev/datenschutz).
 
 <p class="meta">Stand: Dezember 2026</p>

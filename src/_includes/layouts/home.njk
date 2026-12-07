@@ -68,7 +68,7 @@ layout: layouts/base.njk
       {%- if site.links.mattermost_url and site.links.mattermost_handle %}
       <li><a href="{{ site.links.mattermost_url }}/messages/@{{ site.links.mattermost_handle }}" target="_blank" rel="noopener">{{ t.ask_mattermost }} @{{ site.links.mattermost_handle }}<span class="vh"> {{ t.newtab }}</span></a><span>{{ t.ask_mattermost_note }}</span></li>
       {%- endif %}
-      <li><a href="{{ site.links.contact }}">{{ t.ask_contact }}</a><span>{{ t.ask_contact_note }}</span></li>
+      <li><a href="{{ site.links.contact | t(lang) }}">{{ t.ask_contact }}</a><span>{{ t.ask_contact_note }}</span></li>
     </ul>
   </div>
 </section>
@@ -82,7 +82,7 @@ layout: layouts/base.njk
       <p>{{ t.fund_nomerge }}</p>
     </div>
     <div class="ctas">
-      <a class="btn cta" href="{{ site.links.contact }}">{{ t.fund_btn }}</a>
+      <a class="btn cta" href="{{ site.links.contact | t(lang) }}">{{ t.fund_btn }}</a>
       {%- if site.links.payment %}<a class="btn" href="{{ site.links.payment }}">{{ t.fund_pay }}</a>{% endif %}
       {%- if site.links.joomla_sponsor %}
       <p class="also">{{ t.fund_joomla_q }} <a href="{{ site.links.joomla_sponsor }}">{{ t.fund_joomla }}</a></p>
@@ -97,13 +97,19 @@ layout: layouts/base.njk
     <h2>{{ t.soon_h2 }}</h2>
     <p>{{ t.soon_text }}</p>
     <p>{{ t.soon_invite | safe }}</p>
-    <ul class="ways">
-    {%- for item in prs.upcoming %}
-      <li><b>{{ item.title | t(lang) }}</b>
-        <span class="src"><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.ref }}<span class="vh"> {{ t.newtab }}</span></a>
-        {%- if item.demo %} <a class="demo" href="{{ item.demo }}" target="_blank" rel="noopener">{{ t.demo }}<span class="vh"> {{ t.newtab }}</span></a>{% endif %}</span></li>
+    {%- for group in prs.upcoming %}
+    <div class="group">
+      <div class="gh"><h3 class="gt">{{ group.title | t(lang) }}</h3>{% set sponsor = group.sponsor %}{% include "partials/sponsor.njk" %}</div>
+      <ul class="ways">
+      {%- for item in group.items %}
+        <li><b>{{ item.title | t(lang) }}</b>
+          <span class="src"><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.ref }}<span class="vh"> {{ t.newtab }}</span></a>
+          {%- if item.demo %} <a class="demo" href="{{ item.demo }}" target="_blank" rel="noopener">{{ t.demo }}<span class="vh"> {{ t.newtab }}</span></a>{% endif %}
+          {%- if item.sponsor %} {% set sponsor = item.sponsor %}{% include "partials/sponsor.njk" %}{% endif %}</span></li>
+      {%- endfor %}
+      </ul>
+    </div>
     {%- endfor %}
-    </ul>
   </div>
 </section>
 {%- endif %}

@@ -51,7 +51,7 @@ Hadergasse 32\
 97469 Gochsheim, Germany
 
 Phone: +49 (0) 9721 5386043\
-Contact: [contact form on jcrafts.dev](https://jcrafts.dev/kontakt), further details in the [legal notice](https://jcrafts.dev/impressum)
+Contact: [contact form on jcrafts.dev](https://jcrafts.dev/en/contact), further details in the [legal notice](https://jcrafts.dev/impressum)
 
 The controller is the natural or legal person who, alone or jointly with others, decides on the purposes and means of processing personal data.
 
@@ -93,10 +93,10 @@ The website fetches the status of the pull requests from GitHub when the page is
 
 ### Links to other websites
 
-This website links to other services, for example GitHub, the Joomla Playground, issues.joomla.org, manual.joomla.org, joomla.org, the Joomla community chat (Mattermost) and sponsors’ websites. Data is only transferred when you click such a link. From then on, the privacy policy of the respective provider applies.
+This website links to other services, for example GitHub, the Joomla Playground, issues.joomla.org, manual.joomla.org, joomla.org, the Joomla community chat (Mattermost) and project partners’ websites. Data is only transferred when you click such a link. From then on, the privacy policy of the respective provider applies.
 
-### Contact and sponsoring enquiries
+### Contact and project enquiries
 
-This website has no contact form of its own. Enquiries, including about sponsoring, go through the contact form on jcrafts.dev. The [privacy policy of jcrafts.dev](https://jcrafts.dev/datenschutz) applies there.
+This website has no contact form of its own. Enquiries, including about joint projects, go through the contact form on jcrafts.dev. The [privacy policy of jcrafts.dev](https://jcrafts.dev/datenschutz) applies there.
 
 <p class="meta">Last updated: December 2026</p>
