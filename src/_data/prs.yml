@@ -80,6 +80,16 @@ upcoming:
           en: "Contacts: batch option “Linked user becomes creator”"
         ref: LadySolveig/joomla-cms#24
         url: https://github.com/LadySolveig/joomla-cms/pull/24
+      - title:
+          de: "Stapelverarbeitung: Optionen aus Plugins, mit „Kontakte anlegen“ in der Benutzerliste"
+          en: "Batch: options from plugins, with “Create Contacts” in the user list"
+        ref: LadySolveig/joomla-cms#27
+        url: https://github.com/LadySolveig/joomla-cms/pull/27
+      - title:
+          de: "Medien-Feld: JavaScript-Fehler bei deaktiviertem Feld beheben"
+          en: "Media field: fix the JavaScript error of a disabled field"
+        ref: LadySolveig/joomla-cms#26
+        url: https://github.com/LadySolveig/joomla-cms/pull/26
 
   - id: other
     title:
