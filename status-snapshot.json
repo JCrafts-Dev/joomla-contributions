@@ -23,10 +23,11 @@
     "merged": false,
     "base": "6.2-dev",
     "labels": [
+      "RTC",
       "Language Change",
       "PR-6.2-dev"
     ],
-    "status": "tests"
+    "status": "rtc"
   },
   "48300": {
     "number": 48300,
