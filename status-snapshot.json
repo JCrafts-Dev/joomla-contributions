@@ -4,7 +4,7 @@
     "title": "[6.3] Add option to disable automated updates for installation via cli",
     "url": "https://github.com/joomla/joomla-cms/pull/47704",
     "state": "open",
-    "draft": true,
+    "draft": false,
     "merged": false,
     "base": "6.3-dev",
     "labels": [
@@ -12,7 +12,7 @@
       "Language Change",
       "PR-6.3-dev"
     ],
-    "status": "draft"
+    "status": "tests"
   },
   "48121": {
     "number": 48121,
