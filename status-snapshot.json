@@ -25,6 +25,7 @@
     "labels": [
       "RTC",
       "Language Change",
+      "bug",
       "PR-6.2-dev"
     ],
     "status": "rtc"
